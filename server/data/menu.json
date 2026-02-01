@@ -1,0 +1,121 @@
+[
+  {
+    "name": "Paneer Butter Masala",
+    "price": 220,
+    "category": "Main Course",
+    "isAvailable": true,
+    "image": "/images/menu/paneer.jpg"
+  }
+  ,
+  {
+    "id": 2,
+    "name": "Chicken Biryani",
+    "category": "Main Course",
+    "price": 260,
+    "isAvailable": true,
+    "image": "https://source.unsplash.com/800x600/?chicken,biryani"    },
+  {
+    "id": 3,
+    "name": "Veg Biryani",
+    "category": "Main Course",
+    "price": 190,
+    "isAvailable": true,
+    "image": "https://images.unsplash.com/photo-1626509653291-68c88c7c9f7d"
+  },
+  {
+    "id": 4,
+    "name": "Butter Naan",
+    "category": "Appetizer",
+    "price": 45,
+    "isAvailable": true,
+    "image": "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46"
+  },
+  {
+    "id": 5,
+    "name": "Garlic Naan",
+    "category": "Appetizer",
+    "price": 55,
+    "isAvailable": true,
+    "image": "https://images.unsplash.com/photo-1633440933131-63ab5a0b92e0"
+  },
+  {
+    "id": 6,
+    "name": "Chicken 65",
+    "category": "Appetizer",
+    "price": 210,
+    "isAvailable": true,
+    "image": "https://images.unsplash.com/photo-1604908554025-e4777c4a4c3b"
+  },
+  {
+    "id": 7,
+    "name": "Gobi Manchurian",
+    "category": "Appetizer",
+    "price": 160,
+    "isAvailable": true,
+    "image": "https://images.unsplash.com/photo-1647074215900-9d8e0f5d6a8f"
+  },
+  {
+    "id": 8,
+    "name": "Masala Dosa",
+    "category": "Main Course",
+    "price": 120,
+    "isAvailable": true,
+    "image": "https://images.unsplash.com/photo-1668236543090-82d6c4b7d8e1"
+  },
+  {
+    "id": 9,
+    "name": "Idli Sambar",
+    "category": "Main Course",
+    "price": 80,
+    "isAvailable": true,
+    "image": "https://images.unsplash.com/photo-1606491956689-2ea866880c84"
+  },
+  {
+    "id": 10,
+    "name": "Veg Fried Rice",
+    "category": "Main Course",
+    "price": 170,
+    "isAvailable": true,
+    "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b"
+  },
+  {
+    "id": 11,
+    "name": "Chicken Fried Rice",
+    "category": "Main Course",
+    "price": 210,
+    "isAvailable": true,
+    "image": "https://images.unsplash.com/photo-1628294896516-344152572ee8"
+  },
+  {
+    "id": 12,
+    "name": "Cold Coffee",
+    "category": "Beverage",
+    "price": 90,
+    "isAvailable": true,
+    "image": "https://images.unsplash.com/photo-1590080877777-9c8bdf59c5f1"
+  },
+  {
+    "id": 13,
+    "name": "Fresh Lime Soda",
+    "category": "Beverage",
+    "price": 70,
+    "isAvailable": true,
+    "image": "https://images.unsplash.com/photo-1558642452-9d2a7deb7f62"
+  },
+  {
+    "id": 14,
+    "name": "Gulab Jamun",
+    "category": "Dessert",
+    "price": 60,
+    "isAvailable": true,
+    "image": "https://images.unsplash.com/photo-1612197527276-5c2b8f8e4b89"
+  },
+  {
+    "id": 15,
+    "name": "Ice Cream",
+    "category": "Dessert",
+    "price": 80,
+    "isAvailable": true,
+    "image": "https://images.unsplash.com/photo-1505253216365-1dce5c56b5e0"
+  }
+]
